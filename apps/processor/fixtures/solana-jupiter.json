@@ -1,0 +1,83 @@
+{
+  "description": "Jupiter V6 aggregated swap: SOL → memecoin. Jupiter wraps inner DEX calls. The decoder should attribute this to Jupiter (not the inner DEX).",
+  "signature": "5xJupiterSwapSignature1234567890abcdef1234567890abcdef1234567890abc",
+  "transaction": {
+    "message": {
+      "accountKeys": [
+        { "pubkey": "7xKXtg2CW87d97TXJSDpbD5jBkheTqA83TZRuJosgAsU" },
+        { "pubkey": "JUP6LkbZbjS1jKKwapdHNy74zcZ3tLUZoi5QNyVTaV4" },
+        { "pubkey": "DezXAZ8z7PnrnRJjz3wXBoRgixCa6xjnB7YaB1pPB263" }
+      ],
+      "instructions": [
+        {
+          "programId": "JUP6LkbZbjS1jKKwapdHNy74zcZ3tLUZoi5QNyVTaV4",
+          "accounts": [
+            "7xKXtg2CW87d97TXJSDpbD5jBkheTqA83TZRuJosgAsU",
+            "PoolAccountJupiter1234567890abcdef1234567890ab"
+          ],
+          "data": "base58encodeddata"
+        }
+      ]
+    }
+  },
+  "meta": {
+    "preTokenBalances": [
+      {
+        "accountIndex": 2,
+        "mint": "DezXAZ8z7PnrnRJjz3wXBoRgixCa6xjnB7YaB1pPB263",
+        "owner": "7xKXtg2CW87d97TXJSDpbD5jBkheTqA83TZRuJosgAsU",
+        "uiTokenAmount": {
+          "uiAmountString": "0.0",
+          "amount": "0",
+          "decimals": 5
+        }
+      }
+    ],
+    "postTokenBalances": [
+      {
+        "accountIndex": 2,
+        "mint": "DezXAZ8z7PnrnRJjz3wXBoRgixCa6xjnB7YaB1pPB263",
+        "owner": "7xKXtg2CW87d97TXJSDpbD5jBkheTqA83TZRuJosgAsU",
+        "uiTokenAmount": {
+          "uiAmountString": "250000.0",
+          "amount": "25000000000",
+          "decimals": 5
+        }
+      }
+    ],
+    "preBalances": [5000000000, 0, 0],
+    "postBalances": [2500000000, 0, 0],
+    "fee": 5000,
+    "innerInstructions": [
+      {
+        "index": 0,
+        "instructions": [
+          {
+            "programId": "675kPX9MHTjS2zt1qfr1NYHuzeLXfQM9H24wFSUt1Mp8",
+            "accounts": [],
+            "data": ""
+          }
+        ]
+      }
+    ],
+    "err": null
+  },
+  "slot": 250000000,
+  "blockTime": 1700000000,
+  "expected": {
+    "chain": "solana",
+    "dex": "jupiter",
+    "type": "buy",
+    "maker": "7xKXtg2CW87d97TXJSDpbD5jBkheTqA83TZRuJosgAsU",
+    "tokenIn": {
+      "address": "So11111111111111111111111111111111111111112",
+      "decimals": 9,
+      "amount": "2499995000"
+    },
+    "tokenOut": {
+      "address": "DezXAZ8z7PnrnRJjz3wXBoRgixCa6xjnB7YaB1pPB263",
+      "decimals": 5,
+      "amount": "25000000000"
+    }
+  }
+}

@@ -1,0 +1,72 @@
+{
+  "description": "Meteora DLMM swap: SOL → memecoin. Buying a token with SOL. Discrete liquidity market maker on Solana.",
+  "signature": "2xMeteoraSwapSig1234567890abcdef1234567890abcdef1234567890abcdef12",
+  "transaction": {
+    "message": {
+      "accountKeys": [
+        { "pubkey": "5Q544fKrFoe6tsEbD7S8EmxGTJYAKtTVhAW5Q5pge4j1" },
+        { "pubkey": "LBUZKhRxPF3XUpBCjp4YzTKgLccjZhTSDM9YuVaPwxo" },
+        { "pubkey": "MeteoraPoolAccount12345678901234567890123456" }
+      ],
+      "instructions": [
+        {
+          "programId": "LBUZKhRxPF3XUpBCjp4YzTKgLccjZhTSDM9YuVaPwxo",
+          "accounts": [
+            "5Q544fKrFoe6tsEbD7S8EmxGTJYAKtTVhAW5Q5pge4j1",
+            "MeteoraPoolAccount12345678901234567890123456"
+          ],
+          "data": "base58meteoradata"
+        }
+      ]
+    }
+  },
+  "meta": {
+    "preTokenBalances": [
+      {
+        "accountIndex": 1,
+        "mint": "JUPyiwrYJFskUPiHa7hkeR8VUtAeFoSYbKedZNsDvCN",
+        "owner": "5Q544fKrFoe6tsEbD7S8EmxGTJYAKtTVhAW5Q5pge4j1",
+        "uiTokenAmount": {
+          "uiAmountString": "0.0",
+          "amount": "0",
+          "decimals": 6
+        }
+      }
+    ],
+    "postTokenBalances": [
+      {
+        "accountIndex": 1,
+        "mint": "JUPyiwrYJFskUPiHa7hkeR8VUtAeFoSYbKedZNsDvCN",
+        "owner": "5Q544fKrFoe6tsEbD7S8EmxGTJYAKtTVhAW5Q5pge4j1",
+        "uiTokenAmount": {
+          "uiAmountString": "5000.0",
+          "amount": "5000000000",
+          "decimals": 6
+        }
+      }
+    ],
+    "preBalances": [3500000000, 0, 0],
+    "postBalances": [1000000000, 0, 0],
+    "fee": 5000,
+    "innerInstructions": [],
+    "err": null
+  },
+  "slot": 250000300,
+  "blockTime": 1700000300,
+  "expected": {
+    "chain": "solana",
+    "dex": "meteora_dlmm",
+    "type": "buy",
+    "maker": "5Q544fKrFoe6tsEbD7S8EmxGTJYAKtTVhAW5Q5pge4j1",
+    "tokenIn": {
+      "address": "So11111111111111111111111111111111111111112",
+      "decimals": 9,
+      "amount": "2499995000"
+    },
+    "tokenOut": {
+      "address": "JUPyiwrYJFskUPiHa7hkeR8VUtAeFoSYbKedZNsDvCN",
+      "decimals": 6,
+      "amount": "5000000000"
+    }
+  }
+}

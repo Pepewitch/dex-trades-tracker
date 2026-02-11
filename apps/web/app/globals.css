@@ -1,0 +1,80 @@
+/**
+ * Global stylesheet for the DEX Trade Monitor dashboard.
+ *
+ * Uses Tailwind CSS v4's CSS-first configuration approach. The @theme directive
+ * defines custom design tokens (colors, fonts, etc.) that become available as
+ * Tailwind utility classes (e.g., bg-background, text-primary, border-border).
+ *
+ * Color palette:
+ * - background: Very dark blue-black (#0a0a14) — page background
+ * - surface: Dark navy (#1a1a2e) — card/panel backgrounds
+ * - primary: Bright green (#00FFA7) — buy indicators, buttons, accents
+ * - sell: Red (#ef5350) — sell indicators
+ * - swap: Blue (#42a5f5) — swap/neutral indicators
+ * - text: Light gray (#e4e4e7) — primary text
+ * - text-secondary: Muted gray (#71717a) — secondary/helper text
+ * - border: Dark border (#2a2a3e) — dividers and borders
+ */
+@import "tailwindcss";
+
+@theme {
+  --color-background: #0a0a14;
+  --color-surface: #1a1a2e;
+  --color-primary: #00FFA7;
+  --color-sell: #ef5350;
+  --color-swap: #42a5f5;
+  --color-text: #e4e4e7;
+  --color-text-secondary: #71717a;
+  --color-border: #2a2a3e;
+}
+
+/* Custom scrollbar styling for the dark theme */
+::-webkit-scrollbar {
+  width: 6px;
+  height: 6px;
+}
+
+::-webkit-scrollbar-track {
+  background: var(--color-background);
+}
+
+::-webkit-scrollbar-thumb {
+  background: var(--color-border);
+  border-radius: 3px;
+}
+
+::-webkit-scrollbar-thumb:hover {
+  background: var(--color-text-secondary);
+}
+
+/* Smooth scrolling for the trade table */
+.trade-table-container {
+  scroll-behavior: smooth;
+}
+
+/* Detail panel slide-in transition */
+.detail-panel {
+  width: 0;
+  min-width: 0;
+  overflow: hidden;
+  transition: width 0.3s ease, min-width 0.3s ease;
+}
+
+.detail-panel-open {
+  width: 50%;
+  min-width: 50%;
+}
+
+@media (max-width: 768px) {
+  .detail-panel {
+    position: fixed;
+    top: 0;
+    right: 0;
+    height: 100vh;
+  }
+
+  .detail-panel-open {
+    width: 80vw;
+    min-width: 80vw;
+  }
+}

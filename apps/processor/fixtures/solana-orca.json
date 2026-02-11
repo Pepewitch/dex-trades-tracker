@@ -1,0 +1,72 @@
+{
+  "description": "Orca Whirlpool swap: memecoin → SOL. Selling a token for SOL through Orca's concentrated liquidity Whirlpool.",
+  "signature": "4xOrcaWhirlpoolSwap1234567890abcdef1234567890abcdef1234567890abcde",
+  "transaction": {
+    "message": {
+      "accountKeys": [
+        { "pubkey": "HN7cABqLq46Es1jh92dQQisAq662SmxELLLsHHe4YWrH" },
+        { "pubkey": "whirLbMiicVdio4qvUfM5KAg6Ct8VwpYzGff3uctyCc" },
+        { "pubkey": "OrcaPoolAccount123456789012345678901234567890" }
+      ],
+      "instructions": [
+        {
+          "programId": "whirLbMiicVdio4qvUfM5KAg6Ct8VwpYzGff3uctyCc",
+          "accounts": [
+            "HN7cABqLq46Es1jh92dQQisAq662SmxELLLsHHe4YWrH",
+            "OrcaPoolAccount123456789012345678901234567890"
+          ],
+          "data": "base58orcadata"
+        }
+      ]
+    }
+  },
+  "meta": {
+    "preTokenBalances": [
+      {
+        "accountIndex": 2,
+        "mint": "JUPyiwrYJFskUPiHa7hkeR8VUtAeFoSYbKedZNsDvCN",
+        "owner": "HN7cABqLq46Es1jh92dQQisAq662SmxELLLsHHe4YWrH",
+        "uiTokenAmount": {
+          "uiAmountString": "10000.0",
+          "amount": "10000000000",
+          "decimals": 6
+        }
+      }
+    ],
+    "postTokenBalances": [
+      {
+        "accountIndex": 2,
+        "mint": "JUPyiwrYJFskUPiHa7hkeR8VUtAeFoSYbKedZNsDvCN",
+        "owner": "HN7cABqLq46Es1jh92dQQisAq662SmxELLLsHHe4YWrH",
+        "uiTokenAmount": {
+          "uiAmountString": "0.0",
+          "amount": "0",
+          "decimals": 6
+        }
+      }
+    ],
+    "preBalances": [1000000000, 0, 0],
+    "postBalances": [2000000000, 0, 0],
+    "fee": 5000,
+    "innerInstructions": [],
+    "err": null
+  },
+  "slot": 250000200,
+  "blockTime": 1700000200,
+  "expected": {
+    "chain": "solana",
+    "dex": "orca_whirlpool",
+    "type": "sell",
+    "maker": "HN7cABqLq46Es1jh92dQQisAq662SmxELLLsHHe4YWrH",
+    "tokenIn": {
+      "address": "JUPyiwrYJFskUPiHa7hkeR8VUtAeFoSYbKedZNsDvCN",
+      "decimals": 6,
+      "amount": "10000000000"
+    },
+    "tokenOut": {
+      "address": "So11111111111111111111111111111111111111112",
+      "decimals": 9,
+      "amount": "1000005000"
+    }
+  }
+}

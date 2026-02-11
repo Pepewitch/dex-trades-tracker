@@ -1,0 +1,35 @@
+{
+  "description": "Uniswap V3 swap on Base: USDC → AERO token via a V3 pool. amount0 is positive (USDC in), amount1 is negative (AERO out). Buying AERO with USDC.",
+  "log": {
+    "address": "0xd0b53D9277642d899DF5C87A3966A349A798F224",
+    "topics": [
+      "0xc42079f94a6350d7e6235f29174924f928cc2ac818eb64fed8004e115fbcca67",
+      "0x0000000000000000000000003fc91a3afd70395cd496c647d5a6cc9d4b2b7fad",
+      "0x000000000000000000000000d8da6bf26964af9d7eed9e03e53415d37aa96045"
+    ],
+    "data": "0x000000000000000000000000000000000000000000000000000000003b9aca00fffffffffffffffffffffffffffffffffffffffffffffffff21f494c589c00000000000000000000000000000000000000000001234567890abcdef012345678000000000000000000000000000000000000000000000123456789abcdef01230000000000000000000000000000000000000000000000000000000000030d40",
+    "blockNumber": 12345700,
+    "transactionHash": "0xdef456789012345678901234567890abcdef1234567890abcdef123456abc123"
+  },
+  "pairInfo": {
+    "token0": "0x833589fcd6edb6e08f4c7c32d4f71b54bda02913",
+    "token1": "0x940181a94a35a4569e4529a3cdfb74e38fd98631",
+    "decimals0": 6,
+    "decimals1": 18,
+    "factory": "0x33128a8fC17869897dcE68Ed026d694621f6FDfD"
+  },
+  "expected": {
+    "chain": "base",
+    "dex": "uniswap_v3",
+    "type": "buy",
+    "tokenIn": {
+      "address": "0x833589fcd6edb6e08f4c7c32d4f71b54bda02913",
+      "decimals": 6,
+      "amount": "1000000000"
+    },
+    "tokenOut": {
+      "address": "0x940181a94a35a4569e4529a3cdfb74e38fd98631",
+      "decimals": 18
+    }
+  }
+}

@@ -1,0 +1,92 @@
+{
+  "description": "Raydium AMM V4 swap: USDC → some token (memecoin). Direct swap without Jupiter.",
+  "signature": "3xRaydiumSwapSignature1234567890abcdef1234567890abcdef1234567890abc",
+  "transaction": {
+    "message": {
+      "accountKeys": [
+        { "pubkey": "9WzDXwBbmkg8ZTbNMqUxvQRAyrZzDsGYdLVL9zYtAWWM" },
+        { "pubkey": "675kPX9MHTjS2zt1qfr1NYHuzeLXfQM9H24wFSUt1Mp8" },
+        { "pubkey": "TokenAccountForUSDC" }
+      ],
+      "instructions": [
+        {
+          "programId": "675kPX9MHTjS2zt1qfr1NYHuzeLXfQM9H24wFSUt1Mp8",
+          "accounts": [
+            "9WzDXwBbmkg8ZTbNMqUxvQRAyrZzDsGYdLVL9zYtAWWM",
+            "RaydiumPoolAddress1234567890abcdef123456789012"
+          ],
+          "data": "base58raydiumdata"
+        }
+      ]
+    }
+  },
+  "meta": {
+    "preTokenBalances": [
+      {
+        "accountIndex": 2,
+        "mint": "EPjFWdd5AufqSSqeM2qN1xzybapC8G4wEGGkZwyTDt1v",
+        "owner": "9WzDXwBbmkg8ZTbNMqUxvQRAyrZzDsGYdLVL9zYtAWWM",
+        "uiTokenAmount": {
+          "uiAmountString": "500.0",
+          "amount": "500000000",
+          "decimals": 6
+        }
+      },
+      {
+        "accountIndex": 3,
+        "mint": "DezXAZ8z7PnrnRJjz3wXBoRgixCa6xjnB7YaB1pPB263",
+        "owner": "9WzDXwBbmkg8ZTbNMqUxvQRAyrZzDsGYdLVL9zYtAWWM",
+        "uiTokenAmount": {
+          "uiAmountString": "0.0",
+          "amount": "0",
+          "decimals": 5
+        }
+      }
+    ],
+    "postTokenBalances": [
+      {
+        "accountIndex": 2,
+        "mint": "EPjFWdd5AufqSSqeM2qN1xzybapC8G4wEGGkZwyTDt1v",
+        "owner": "9WzDXwBbmkg8ZTbNMqUxvQRAyrZzDsGYdLVL9zYtAWWM",
+        "uiTokenAmount": {
+          "uiAmountString": "400.0",
+          "amount": "400000000",
+          "decimals": 6
+        }
+      },
+      {
+        "accountIndex": 3,
+        "mint": "DezXAZ8z7PnrnRJjz3wXBoRgixCa6xjnB7YaB1pPB263",
+        "owner": "9WzDXwBbmkg8ZTbNMqUxvQRAyrZzDsGYdLVL9zYtAWWM",
+        "uiTokenAmount": {
+          "uiAmountString": "1000000.0",
+          "amount": "100000000000",
+          "decimals": 5
+        }
+      }
+    ],
+    "preBalances": [10000000, 0, 0, 0],
+    "postBalances": [9990000, 0, 0, 0],
+    "fee": 5000,
+    "innerInstructions": [],
+    "err": null
+  },
+  "slot": 250000100,
+  "blockTime": 1700000100,
+  "expected": {
+    "chain": "solana",
+    "dex": "raydium_amm_v4",
+    "type": "buy",
+    "maker": "9WzDXwBbmkg8ZTbNMqUxvQRAyrZzDsGYdLVL9zYtAWWM",
+    "tokenIn": {
+      "address": "EPjFWdd5AufqSSqeM2qN1xzybapC8G4wEGGkZwyTDt1v",
+      "decimals": 6,
+      "amount": "100000000"
+    },
+    "tokenOut": {
+      "address": "DezXAZ8z7PnrnRJjz3wXBoRgixCa6xjnB7YaB1pPB263",
+      "decimals": 5,
+      "amount": "100000000000"
+    }
+  }
+}

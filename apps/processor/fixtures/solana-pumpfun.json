@@ -1,0 +1,72 @@
+{
+  "description": "PumpFun bonding curve swap: SOL → memecoin. Buying a token during the bonding curve phase.",
+  "signature": "1xPumpfunSwapSig1234567890abcdef1234567890abcdef1234567890abcdef1",
+  "transaction": {
+    "message": {
+      "accountKeys": [
+        { "pubkey": "FbGeZS8LiPCnnz9mP9F2fBMQ3ASJ7gqBVHbFXKN3AEkj" },
+        { "pubkey": "6EF8rrecthR5Dkzon8Nwu78hRvfCKubJ14M5uBEwF6P" },
+        { "pubkey": "PumpfunBondingCurveAccount1234567890123456789" }
+      ],
+      "instructions": [
+        {
+          "programId": "6EF8rrecthR5Dkzon8Nwu78hRvfCKubJ14M5uBEwF6P",
+          "accounts": [
+            "FbGeZS8LiPCnnz9mP9F2fBMQ3ASJ7gqBVHbFXKN3AEkj",
+            "PumpfunBondingCurveAccount1234567890123456789"
+          ],
+          "data": "base58pumpfundata"
+        }
+      ]
+    }
+  },
+  "meta": {
+    "preTokenBalances": [
+      {
+        "accountIndex": 2,
+        "mint": "PumpTokenMint12345678901234567890123456789012",
+        "owner": "FbGeZS8LiPCnnz9mP9F2fBMQ3ASJ7gqBVHbFXKN3AEkj",
+        "uiTokenAmount": {
+          "uiAmountString": "0.0",
+          "amount": "0",
+          "decimals": 6
+        }
+      }
+    ],
+    "postTokenBalances": [
+      {
+        "accountIndex": 2,
+        "mint": "PumpTokenMint12345678901234567890123456789012",
+        "owner": "FbGeZS8LiPCnnz9mP9F2fBMQ3ASJ7gqBVHbFXKN3AEkj",
+        "uiTokenAmount": {
+          "uiAmountString": "500000.0",
+          "amount": "500000000000",
+          "decimals": 6
+        }
+      }
+    ],
+    "preBalances": [5000000000, 0, 0],
+    "postBalances": [4000000000, 0, 0],
+    "fee": 5000,
+    "innerInstructions": [],
+    "err": null
+  },
+  "slot": 250000400,
+  "blockTime": 1700000400,
+  "expected": {
+    "chain": "solana",
+    "dex": "pumpfun",
+    "type": "buy",
+    "maker": "FbGeZS8LiPCnnz9mP9F2fBMQ3ASJ7gqBVHbFXKN3AEkj",
+    "tokenIn": {
+      "address": "So11111111111111111111111111111111111111112",
+      "decimals": 9,
+      "amount": "999995000"
+    },
+    "tokenOut": {
+      "address": "PumpTokenMint12345678901234567890123456789012",
+      "decimals": 6,
+      "amount": "500000000000"
+    }
+  }
+}

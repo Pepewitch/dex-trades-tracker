@@ -1,0 +1,36 @@
+{
+  "description": "Aerodrome AMM (V2-style) swap on Base: USDC → AERO token. Aerodrome uses the same V2 Swap event signature. Buying AERO with USDC.",
+  "log": {
+    "address": "0xB4885Bc63399BF5518b994c1d0C153334Ee579D0",
+    "topics": [
+      "0xd78ad95fa46c994b6551d0da85fc275fe613ce37657fb8d5e3d130840159d822",
+      "0x000000000000000000000000cf77a3ba9a5ca399ab17f94f9b7a28e40fecd1a8",
+      "0x000000000000000000000000abcdef1234567890abcdef1234567890abcdef12"
+    ],
+    "data": "0x00000000000000000000000000000000000000000000000000000000000f424000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000de0b6b3a7640000",
+    "blockNumber": 12345800,
+    "transactionHash": "0x1234567890abcdef1234567890abcdef1234567890abcdef1234567890abcdef"
+  },
+  "pairInfo": {
+    "token0": "0x833589fcd6edb6e08f4c7c32d4f71b54bda02913",
+    "token1": "0x940181a94a35a4569e4529a3cdfb74e38fd98631",
+    "decimals0": 6,
+    "decimals1": 18,
+    "factory": "0x420DD381b31aEf6683db6B902084cB0FFECe40Da"
+  },
+  "expected": {
+    "chain": "base",
+    "dex": "aerodrome_amm",
+    "type": "buy",
+    "tokenIn": {
+      "address": "0x833589fcd6edb6e08f4c7c32d4f71b54bda02913",
+      "decimals": 6,
+      "amount": "1000000"
+    },
+    "tokenOut": {
+      "address": "0x940181a94a35a4569e4529a3cdfb74e38fd98631",
+      "decimals": 18,
+      "amount": "1000000000000000000"
+    }
+  }
+}

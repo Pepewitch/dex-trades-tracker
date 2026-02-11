@@ -1,0 +1,30 @@
+{
+  "description": "Balancer V2 swap on Base: AERO token → USDC via the Balancer Vault. Selling AERO for USDC. Token addresses are in the topics.",
+  "log": {
+    "address": "0xBA12222222228d8Ba445958a75a0704d566BF2C8",
+    "topics": [
+      "0x2170c741c41531aec20e7c107c24eecfdd15e69c9bb0a8dd37b1840b9e0b207b",
+      "0x0000000000000000000000000000000000000000000000000000000000abcdef",
+      "0x000000000000000000000000940181a94a35a4569e4529a3cdfb74e38fd98631",
+      "0x000000000000000000000000833589fcd6edb6e08f4c7c32d4f71b54bda02913"
+    ],
+    "data": "0x0000000000000000000000000000000000000000000000000de0b6b3a764000000000000000000000000000000000000000000000000000000000000b2d05e00",
+    "blockNumber": 12345900,
+    "transactionHash": "0xfedcba0987654321fedcba0987654321fedcba0987654321fedcba0987654321"
+  },
+  "expected": {
+    "chain": "base",
+    "dex": "balancer_v2",
+    "type": "sell",
+    "tokenIn": {
+      "address": "0x940181a94a35a4569e4529a3cdfb74e38fd98631",
+      "decimals": 18,
+      "amount": "1000000000000000000"
+    },
+    "tokenOut": {
+      "address": "0x833589fcd6edb6e08f4c7c32d4f71b54bda02913",
+      "decimals": 18,
+      "amount": "3000000000"
+    }
+  }
+}

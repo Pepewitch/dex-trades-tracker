@@ -1,0 +1,36 @@
+{
+  "description": "Uniswap V2 swap on Base: AERO token -> USDC. amount0In=1e18 AERO, amount1Out=2e9 USDC.",
+  "log": {
+    "address": "0x88A43bbDF9D098eEC7bCEda4e2494615dfD9bB9C",
+    "topics": [
+      "0xd78ad95fa46c994b6551d0da85fc275fe613ce37657fb8d5e3d130840159d822",
+      "0x0000000000000000000000003fc91a3afd70395cd496c647d5a6cc9d4b2b7fad",
+      "0x000000000000000000000000d8da6bf26964af9d7eed9e03e53415d37aa96045"
+    ],
+    "data": "0x0000000000000000000000000000000000000000000000000de0b6b3a764000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000007735940000",
+    "blockNumber": 12345678,
+    "transactionHash": "0xabc123def456789012345678901234567890abcdef1234567890abcdef123456"
+  },
+  "pairInfo": {
+    "token0": "0x940181a94a35a4569e4529a3cdfb74e38fd98631",
+    "token1": "0x833589fcd6edb6e08f4c7c32d4f71b54bda02913",
+    "decimals0": 18,
+    "decimals1": 6,
+    "factory": "0x8909Dc15e40173Ff4699343b6eB8132c65e18eC6"
+  },
+  "expected": {
+    "chain": "base",
+    "dex": "uniswap_v2",
+    "type": "sell",
+    "tokenIn": {
+      "address": "0x940181a94a35a4569e4529a3cdfb74e38fd98631",
+      "decimals": 18,
+      "amount": "1000000000000000000"
+    },
+    "tokenOut": {
+      "address": "0x833589fcd6edb6e08f4c7c32d4f71b54bda02913",
+      "decimals": 6,
+      "amount": "2000000000"
+    }
+  }
+}

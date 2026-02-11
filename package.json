@@ -1,0 +1,23 @@
+{
+  "name": "trade-monitor",
+  "private": true,
+  "workspaces": ["apps/*", "packages/*"],
+  "scripts": {
+    "dev": "turbo dev",
+    "build": "turbo build",
+    "test": "turbo test",
+    "lint": "turbo lint",
+    "dev:server": "bun run --cwd apps/server dev",
+    "dev:web": "bun run --cwd apps/web dev",
+    "dev:processor:base": "bun run --cwd apps/processor dev:base",
+    "dev:processor:solana": "bun run --cwd apps/processor dev:solana",
+    "mock": "bun run apps/server/scripts/mock-publisher.ts",
+    "db:generate": "bun run --cwd packages/db generate",
+    "db:migrate": "bun run --cwd packages/db migrate"
+  },
+  "devDependencies": {
+    "turbo": "^2.3.0",
+    "typescript": "^5.7.0",
+    "undici-types": "^7.21.0"
+  }
+}
